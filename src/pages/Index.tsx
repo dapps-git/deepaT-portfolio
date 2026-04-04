@@ -6,7 +6,7 @@ import { Globe, Linkedin, Facebook, ShoppingBag, Mail, Video, Instagram } from "
 
 const phones = [ 
   { label: "Number ", number: "+91 9746079860" },
-];
+];7
  
 const links = [ 
   { title: "Atom Science Institute", url: "https://www.atominstitute.co.in/", icon: <Globe className="w-4 h-4" /> },

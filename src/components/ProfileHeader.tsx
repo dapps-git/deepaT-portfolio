@@ -39,16 +39,16 @@ const ProfileHeader = ({ name, designation, businessName, email }: ProfileHeader
         </div>
 
         {/* Right: full image (no rounded avatar) */}
-        <div className="relative shrink-0 w-full sm:w-[240px] md:w-[280px] h-[240px] md:h-[300px] overflow-hidden rounded-3xl shadow-lg">
+        <div className="relative shrink-0 w-full sm:w-[240px] md:w-[280px] h-[360px] md:h-[300px] overflow-hidden rounded-3xl shadow-lg">
           <img
             src={portraitImg}
             alt={name}
-            className="absolute inset-0 w-full h-full object-cover object-[center_20%] opacity-90 transition-transform duration-700 hover:scale-[1.03]"
+            className="absolute inset-0 w-full h-full object-cover object-[center_20%] opacity-140 transition-transform duration-700 hover:scale-[1.03]"
           />
 
           {/* Gradient + opacity overlays */}
-          <div className="absolute inset-0 bg-gradient-to-tr from-indigo-500/35 via-purple-500/20 to-transparent" />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/15 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-tr from-indigo-100/10 via-purple-300/10 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/5 via-black/5 to-transparent" />
 
           {/* subtle highlight */}
           <div className="absolute -top-10 -left-10 h-28 w-28 rounded-full bg-white/10 blur-xl animate-pulse" />
